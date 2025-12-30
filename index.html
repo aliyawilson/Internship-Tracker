@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+  <h1>Internship Tracker</h1>
+</header>
+
+<form id="internshipForm">
+  <div class="form-row">
+    <input type="text" id="company" placeholder="Company" required />
+    <input type="text" id="role" placeholder="Role" required />
+    <input type="text" id="location" placeholder="Location" required />
+    <input type="date" id="applicationStartDate" placeholder="Start Date" required /> 
+    <input type="date" id="applicationEndDate" placeholder="End Date" required />
+    <select id="status" required>
+      <option value="Have not applied">Have not applied</option>
+      <option value="Applied">Applied</option>
+      <option value="Interviewing">Interviewing</option>
+      <option value="Offered">Offered</option>
+      <option value="Rejected">Rejected</option>
+    </select>
+    <button type="submit" id="submitBtn">Add Internship</button>
+  </div>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Company</th>
+      <th>Role</th>
+      <th>Location</th>
+      <th>Start Date</th>
+      <th>End Date</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="internshipList"></tbody>
+</table>
